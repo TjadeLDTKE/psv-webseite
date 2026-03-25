@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Rechtliche Seiten für Suchmaschinen ausschließen
+Disallow: /impressum.html
+Disallow: /datenschutz.html
+
+# Sitemap
+Sitemap: https://volleyball.psv-bochum.de/sitemap.xml

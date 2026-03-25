@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="PSV Bochum Logo">
+  <!-- Stern / Badge shape -->
+  <polygon points="60,4 72,42 112,42 80,66 92,104 60,80 28,104 40,66 8,42 48,42"
+           fill="#026F3D" stroke="#4ADE80" stroke-width="1.5"/>
+  <!-- PSV text -->
+  <text x="60" y="58" text-anchor="middle" font-family="'Barlow Condensed', Arial Narrow, sans-serif"
+        font-weight="900" font-size="18" fill="#FFFFFF" letter-spacing="1">PSV</text>
+  <text x="60" y="74" text-anchor="middle" font-family="'Barlow Condensed', Arial Narrow, sans-serif"
+        font-weight="600" font-size="8" fill="#A8C5B5" letter-spacing="2">BOCHUM</text>
+</svg>
